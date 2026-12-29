@@ -66,4 +66,4 @@ python3 host/analyzer.py --file edge.la --decode uart --csv edge.csv
 
 [寄存器实现](firmware/main.c) · [设备参考手册 RM0008](https://www.st.com/resource/en/reference_manual/rm0008-stm32f103xx-advanced-armbased-32bit-mcus-stmicroelectronics.pdf) · [器件数据手册](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
 
-项目为 AI 生成的公开学习示例，未使用厂商固件库。
+
